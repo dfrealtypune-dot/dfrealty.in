@@ -1,32 +1,33 @@
-# DF Realty — Pune Real Estate Website
+# DF Realty Website
 
-A static website for DF Realty, a Pune-based real estate company.
+A responsive multi-page static website for DF Realty, a Pune-based real estate company.
 
-## Files
+## Pages
+- `index.html` — Home
+- `about.html` — About DF Realty
+- `services.html` — Buying, selling, renting/leasing and commercial real estate
+- `projects.html` — Pune focus locations and enquiry links
+- `contact.html` — Contact details and WhatsApp enquiry form
+- `styles.css` — Shared responsive styling
+- `script.js` — Mobile navigation and WhatsApp enquiry handling
 
-- `index.html` — website pages and content
-- `styles.css` — responsive styling
-- `script.js` — navigation and interactive behaviour
-- `CNAME` — custom domain configuration (`dfrealty.in`)
-
-## Preview locally
-
-Open `index.html` in a web browser. No build tools or package installation are required.
+## Before publishing
+1. Confirm the business phone number in `script.js` and the HTML files.
+2. Add the official business email and office address if available.
+3. Replace stock photos with DF Realty's own approved photos if desired.
+4. Add confirmed project listings only after verifying project names, builder, pricing, availability and applicable MahaRERA details. The Projects page currently shows service locations, not live property inventory.
+5. Review all content and links.
 
 ## Publish with GitHub Pages
+1. Extract the ZIP.
+2. Upload all files and folders inside `dfrealty_website` to the root of your GitHub repository.
+3. In GitHub, open **Settings → Pages**.
+4. Choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
+5. Keep `CNAME` in the repository root for `dfrealty.in`.
+6. In GoDaddy, configure the DNS records required by GitHub Pages and wait for DNS propagation.
+7. In GitHub Pages, enable **Enforce HTTPS** once available.
 
-1. Extract this ZIP file.
-2. Open your GitHub repository.
-3. Upload the **contents of the `dfrealty_website` folder** (not the enclosing folder) into the repository's root.
-4. Commit the files to the `main` branch.
-5. In the repository, open **Settings → Pages**.
-6. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-7. Keep the `CNAME` file in the repository root so GitHub Pages can use `dfrealty.in`.
-
-## Custom domain and HTTPS
-
-Configure the DNS records at your domain registrar to point `dfrealty.in` to GitHub Pages. Once DNS has propagated, return to **Settings → Pages** and enable **Enforce HTTPS** when available.
-
-## Contact details
-
-The website's WhatsApp contact is configured for `8177942263`. Review all contact details, property listings, legal disclosures and business information before publishing.
+## Notes
+- This is a static website; no server or paid CMS is required.
+- The contact form opens WhatsApp with a pre-filled message; it does not store submissions.
+- Images are loaded from Unsplash and therefore require an internet connection.
